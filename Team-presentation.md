@@ -6,7 +6,8 @@ Leadify
 ## Integrantes
 
 ### Juan Diego Ortiz Guerrero
-<img width="200" height="267" alt="Juan Diego" src="https://github.com/user-attachments/assets/a7a9515b-0aa4-47cd-862b-2bde89bc121b" />
+<img width="200" height="267" alt="Juan Diego" src="https://github.com/user-attachments/assets/a7a9515b-0aa4-47cd-862b-2bde89bc121b" style="display:block" />
+
 **Rol:** [tu rol]
 **Responsabilidades:** [tus responsabilidades]
 
