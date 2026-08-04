@@ -6,8 +6,7 @@ Leadify
 ## Integrantes
 
 ### Juan Diego Ortiz Guerrero
-<img width="960" height="1280" alt="WhatsApp Image 2026-07-28 at 8 31 07 PM" src="https://github.com/user-attachments/assets/a7a9515b-0aa4-47cd-862b-2bde89bc121b" />
-
+<img width="200" height="267" alt="Juan Diego" src="https://github.com/user-attachments/assets/a7a9515b-0aa4-47cd-862b-2bde89bc121b" />
 **Rol:** [tu rol]
 **Responsabilidades:** [tus responsabilidades]
 
