@@ -17,12 +17,10 @@ Soy estudiante de Ingeniería en la Pontificia Universidad Javeriana, apasionado
 
 ### Carlos Andres Figueroa Vega
 ![foto](link-a-la-foto)
-**Rol:** 
-**Responsabilidades:** 
+**Rol:** Crecimiento y ventas
+**Responsabilidades:** En cargado de la investigación de posibles clientes, alianzas, cerrar acuerdos y mantenerlos.
 
-[Biografía en un párrafo]
-
----
+I am a Systems Engineering, entrepreneur, and technology and innovation enthusiast. My experience combines software development, artificial intelligence, sales, and marketing, allowing me to approach challenges from both technical and business perspectives. I have led innovation projects and participated in hackathons, turning real-world problems into digital solutions. Currently, I develop products that connect technology, business, and user experience, working with established organizations to create solutions with real-world impact.
 
 ### Santiago Diaz Sabogal
 ![foto](link-a-la-foto)
