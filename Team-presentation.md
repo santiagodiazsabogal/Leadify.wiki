@@ -27,6 +27,7 @@ I am a Systems Engineering, entrepreneur, and technology and innovation enthusia
 **Rol:** Backend Developer
 **Responsabilidades:** Desarrollo de la lógica de negocio del sistema, creación e integración de APIs REST, manejo y procesamiento de datos, y conexión entre el backend y la base de datos.
 
+Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, interesado en la tecnología, el desarrollo de software y la creación de soluciones para problemas reales. Me interesa especialmente el área de ciencia de datos, ya que me llama la atención cómo los datos pueden utilizarse para encontrar patrones, generar conocimiento y apoyar la toma de decisiones. También tengo interés en el desarrollo de aplicaciones y el funcionamiento de los sistemas desde el backend. Me considero una persona curiosa, con ganas de seguir aprendiendo y de aplicar mis conocimientos en proyectos que me permitan crecer tanto académica como profesionalmente.
 
 ---
 
