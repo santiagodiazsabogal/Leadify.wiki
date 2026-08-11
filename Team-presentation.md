@@ -32,7 +32,7 @@ Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana
 ---
 
 ### Sara Cuervo Avendaño
-![foto](link-a-la-foto)
+![foto]<img width="3024" height="4032" alt="Carnet (3)" src="https://github.com/user-attachments/assets/9b0a7332-28c4-45a0-843f-d75261fec468" />
 **Rol:** Finanzas
 **Responsabilidades:** Estructuración de costos y fuentes de ingreso, proyección de ganancias y pérdidas, definición de precios y planes de suscripción, y análisis de rentabilidad y punto de equilibrio.
 
