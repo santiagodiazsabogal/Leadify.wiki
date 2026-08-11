@@ -33,7 +33,7 @@ Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana
 
 ### Sara Cuervo Avendaño
 ![foto](link-a-la-foto)
-**Rol:** 
-**Responsabilidades:** 
+**Rol:** Finanzas
+**Responsabilidades:** Estructuración de costos y fuentes de ingreso, proyección de ganancias y pérdidas, definición de precios y planes de suscripción, y análisis de rentabilidad y punto de equilibrio.
 
-[Biografía en un párrafo]
+Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana, actualmente cursando cuarto semestre. Tengo experiencia en desarrollo web, principalmente en Frontend, así como en integraciones con Backend. También he trabajado en proyectos relacionados con Inteligencia Artificial, con énfasis en agentes para el manejo de finanzas en empresas, lo que me llevó a asumir el rol de finanzas dentro del equipo. Me interesa combinar el desarrollo de software con el análisis financiero, y me considero una persona analítica, organizada y con disposición para seguir aprendiendo y aportar en proyectos que integren tecnología y toma de decisiones.
