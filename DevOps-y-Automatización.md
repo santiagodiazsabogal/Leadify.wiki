@@ -34,10 +34,10 @@ visible en la historia y se pueda leer qué se hizo junto. Así se ve hoy:
 | *   Sincroniza develop con main
 ```
 
-Ramas vivas hoy: `main`, `develop` y tres de funcionalidad ya integradas —
-`feature/verificacion-automatica`, `feature/flujo-de-contribucion` y
-`feature/orden-de-la-raiz`. El procedimiento completo, en comandos, está
-en [`.github/CONTRIBUTING.md`](https://github.com/SaraCuervo/Leadify/blob/main/.github/CONTRIBUTING.md).
+Ramas vivas hoy: `main`, `develop` y cuatro de funcionalidad ya integradas —
+`feature/verificacion-automatica`, `feature/flujo-de-contribucion`,
+`feature/orden-de-la-raiz` y `feature/sin-carpeta-github`. El procedimiento completo, en comandos, está
+en [`Docs/CONTRIBUTING.md`](https://github.com/SaraCuervo/Leadify/blob/main/Docs/CONTRIBUTING.md).
 
 ## Los mensajes de commit
 
@@ -49,26 +49,29 @@ Acuerdo del Daily 5, hecho regla:
   anterior.
 - Si el cambio toca una historia de usuario, se nombra (`HU-3`).
 
-## La verificación automática
+## La verificación
 
-`.github/workflows/verificacion.yml` corre en cada push y en cada Pull Request
-contra `main` y `develop`. Son **dos trabajos independientes** a propósito: si
-la documentación tiene un enlace roto queremos saberlo aunque el motor esté
-bien, y al revés.
+**Es manual, y es una decisión del equipo.** Hubo un workflow de GitHub Actions
+que corría estas mismas tres comprobaciones en cada push, y se quitó junto con
+la carpeta `.github/`. Las comprobaciones siguen existiendo; lo que ya no
+existe es que corran solas.
 
-| Trabajo | Qué comprueba | Cómo |
-|---|---|---|
-| **El motor responde** | Que el recorrido no se rompió: los vocabularios cargan, `recomendar()` devuelve 18 proyectos, cada uno trae los campos del contrato, ningún porcentaje se repite ni sube con la posición, ningún proyecto sale dos veces, el tipo de vivienda no se relajó y dos corridas del mismo formulario dan el mismo orden. **13 comprobaciones.** | `Demo/backend/pruebas/prueba_humo.py` |
-| **El motor responde** | Que el catálogo versionado corresponda al código que lo genera. | `.github/scripts/verificar_catalogo.py` |
-| **La documentación** | Que ningún enlace relativo de los `.md` esté roto. | `.github/scripts/verificar_enlaces.py` |
+| Qué comprueba | Cómo |
+|---|---|
+| Que el recorrido no se rompió: los vocabularios cargan, `recomendar()` devuelve 18 proyectos, cada uno trae los campos del contrato, ningún porcentaje se repite ni sube con la posición, ningún proyecto sale dos veces, el tipo de vivienda no se relajó y dos corridas del mismo formulario dan el mismo orden. **13 comprobaciones.** | `Demo/backend/pruebas/prueba_humo.py` |
+| Que el catálogo versionado corresponda al código que lo genera. | `Script/verificar_catalogo.py` |
+| Que ningún enlace relativo de los `.md` esté roto. | `Script/verificar_enlaces.py` |
 
-Las mismas tres se corren en local antes de subir:
+Desde la raíz del repositorio, antes de subir un cambio:
 
 ```bash
 cd Demo/backend && python pruebas/prueba_humo.py
-cd ../.. && python .github/scripts/verificar_catalogo.py
-python .github/scripts/verificar_enlaces.py
+cd ../.. && python Script/verificar_catalogo.py
+python Script/verificar_enlaces.py
 ```
+
+Tardan menos de un minuto entre las tres. **Quien sube el cambio es quien las
+corre**: sin CI, el único mecanismo que queda es acordarse.
 
 ### Por qué esas tres y no unas pruebas unitarias
 
@@ -81,6 +84,9 @@ Porque son los tres fallos que **no avisan**:
   supuestos de crédito y no lo regenera, **nada falla**: el motor recomienda
   con las reglas viejas. El script lo regenera en otro archivo y compara,
   ignorando la marca de tiempo de la corrida.
+
+Los tres siguen siendo los fallos que no avisan. La diferencia es que ahora
+tampoco avisa nadie más.
 - Un enlace muerto en la documentación no rompe nada al correr, así que nadie
   se entera hasta que alguien lo sigue.
 
@@ -123,12 +129,15 @@ una llamada ni exponer la llave.
 
 ## Qué falta
 
+- **No hay integración continua.** Se quitó a propósito; si algún día se
+  quiere de vuelta, el workflow está en la historia, en la rama
+  `feature/verificacion-automatica`. GitHub Actions solo lee los workflows de
+  `.github/workflows/`, así que recuperarlo es devolver ese archivo a su sitio.
 - **No hay pruebas unitarias por módulo.** La prueba de humo cubre el
   recorrido completo, no las funciones por separado.
 - **No hay despliegue automático.** El push a `main` no dispara el deploy;
   hoy es manual desde el panel de Render.
-- **No hay protección de ramas.** Conviene exigir en GitHub que `main` solo
-  reciba Pull Requests y que la verificación pase antes de poder mezclar:
-  ajustes → Branches → Add rule.
-- **El frontend no se verifica automáticamente.** Se prueba a mano en el
-  navegador.
+- **No hay plantilla de Pull Request.** Lo que pedía —qué cambia, por qué,
+  contra qué historia y cómo se probó— sigue escrito en `Docs/CONTRIBUTING.md`,
+  pero ya no aparece solo al abrir el PR.
+- **El frontend no se verifica.** Se prueba a mano en el navegador.
