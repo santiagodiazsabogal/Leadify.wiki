@@ -39,16 +39,6 @@ Ramas vivas hoy: `main`, `develop` y cuatro de funcionalidad ya integradas —
 `feature/orden-de-la-raiz` y `feature/sin-carpeta-github`. El procedimiento completo, en comandos, es el de arriba; esta página es su
 única fuente.
 
-## Los mensajes de commit
-
-Acuerdo del Daily 5, hecho regla:
-
-- **La primera línea dice qué cambia**, en presente y sin punto final.
-- **El cuerpo dice por qué.** Es lo único que no se puede deducir leyendo el
-  diff: un diff siempre muestra *qué* cambió, nunca qué problema tenía lo
-  anterior.
-- Si el cambio toca una historia de usuario, se nombra (`HU-3`).
-
 ## La verificación
 
 **Es manual, y es una decisión del equipo.** Hubo un workflow de GitHub Actions
