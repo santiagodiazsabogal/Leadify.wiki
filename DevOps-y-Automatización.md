@@ -34,8 +34,9 @@ visible en la historia y se pueda leer qué se hizo junto. Así se ve hoy:
 | *   Sincroniza develop con main
 ```
 
-Ramas vivas hoy: `main`, `develop`, `feature/verificacion-automatica` y
-`feature/flujo-de-contribucion`. El procedimiento completo, en comandos, está
+Ramas vivas hoy: `main`, `develop` y tres de funcionalidad ya integradas —
+`feature/verificacion-automatica`, `feature/flujo-de-contribucion` y
+`feature/orden-de-la-raiz`. El procedimiento completo, en comandos, está
 en [`.github/CONTRIBUTING.md`](https://github.com/SaraCuervo/Leadify/blob/main/.github/CONTRIBUTING.md).
 
 ## Los mensajes de commit
