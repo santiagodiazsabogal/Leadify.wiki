@@ -36,7 +36,7 @@ visible en la historia y se pueda leer qué se hizo junto. Así se ve hoy:
 
 Ramas vivas hoy: `main`, `develop`, `feature/verificacion-automatica` y
 `feature/flujo-de-contribucion`. El procedimiento completo, en comandos, está
-en [`CONTRIBUTING.md`](https://github.com/SaraCuervo/Leadify/blob/main/CONTRIBUTING.md).
+en [`.github/CONTRIBUTING.md`](https://github.com/SaraCuervo/Leadify/blob/main/.github/CONTRIBUTING.md).
 
 ## Los mensajes de commit
 
