@@ -43,35 +43,3 @@ generados a partir de 10 arquetipos de comprador. El catálogo de proyectos, en
 cambio, sí es real: sale de scrapear a Amarilo, Cusezar, Constructora Bolívar y
 Colsubsidio.
 
-## Cómo correrlo
-
-El código está en [`Demo/`](https://github.com/SaraCuervo/Leadify/tree/main/Demo).
-Lo más rápido, solo el formulario, sin backend:
-
-```bash
-git clone https://github.com/SaraCuervo/Leadify.git
-cd Leadify/Demo/frontend/public/experiencia
-python -m http.server 8000
-```
-
-Y abrir <http://localhost:8000>: son siete preguntas y toma unos dos minutos.
-
-Para el motor completo hacen falta dos terminales. La API:
-
-```bash
-cd Demo/backend
-pip install -r requirements.txt
-uvicorn api.app:app --port 8000
-```
-
-Y el formulario, que la consulta en vivo:
-
-```bash
-cd Demo/frontend
-npm install
-npm run dev
-```
-
-Queda en <http://localhost:5173>. La llamada del agente de voz responde en
-modo simulado mientras no se defina `DAPTA_FLOW_WEBHOOK_URL`, así que el
-recorrido se puede probar entero sin llamarle a nadie.
