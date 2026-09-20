@@ -146,5 +146,5 @@ los de sus vecinas con la penalización de distancia correspondiente.
 
 ---
 
-El detalle completo —con las tablas de calibración de cada parámetro— está en
-[`Docs/GUIA_TECNICA.md`](https://github.com/SaraCuervo/Leadify/blob/main/Docs/GUIA_TECNICA.md).
+Las tablas de calibración de cada parámetro están en [[Métricas de Calidad]], y
+cada módulo explica sus decisiones en la cabecera de su propio archivo.

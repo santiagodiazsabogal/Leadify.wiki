@@ -36,8 +36,8 @@ visible en la historia y se pueda leer qué se hizo junto. Así se ve hoy:
 
 Ramas vivas hoy: `main`, `develop` y cuatro de funcionalidad ya integradas —
 `feature/verificacion-automatica`, `feature/flujo-de-contribucion`,
-`feature/orden-de-la-raiz` y `feature/sin-carpeta-github`. El procedimiento completo, en comandos, está
-en [`Docs/CONTRIBUTING.md`](https://github.com/SaraCuervo/Leadify/blob/main/Docs/CONTRIBUTING.md).
+`feature/orden-de-la-raiz` y `feature/sin-carpeta-github`. El procedimiento completo, en comandos, es el de arriba; esta página es su
+única fuente.
 
 ## Los mensajes de commit
 
@@ -138,6 +138,6 @@ una llamada ni exponer la llave.
 - **No hay despliegue automático.** El push a `main` no dispara el deploy;
   hoy es manual desde el panel de Render.
 - **No hay plantilla de Pull Request.** Lo que pedía —qué cambia, por qué,
-  contra qué historia y cómo se probó— sigue escrito en `Docs/CONTRIBUTING.md`,
-  pero ya no aparece solo al abrir el PR.
+  contra qué historia y cómo se probó— queda como acuerdo del equipo, en esta
+  página, pero ya no aparece solo al abrir el PR.
 - **El frontend no se verifica.** Se prueba a mano en el navegador.

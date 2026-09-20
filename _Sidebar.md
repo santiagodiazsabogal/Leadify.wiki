@@ -14,4 +14,4 @@
 
 [Repositorio](https://github.com/SaraCuervo/Leadify) ·
 [Demo/](https://github.com/SaraCuervo/Leadify/tree/main/Demo) ·
-[Guía técnica](https://github.com/SaraCuervo/Leadify/blob/main/Docs/GUIA_TECNICA.md)
+[Instrucciones](https://github.com/SaraCuervo/Leadify/blob/main/Demo/README.md)
