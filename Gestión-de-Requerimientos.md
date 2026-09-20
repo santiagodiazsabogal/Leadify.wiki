@@ -34,33 +34,6 @@ aceptación de HU-5 haya quedado escrito después de esa discusión.
 **Pendiente desde el Daily 1, y todavía abierto al cierre del Daily 5:**
 estimar HU-6 a HU-11.
 
-## Los enunciados
-
-> **Los enunciados de las historias no están en el repositorio.** El tablero
-> de planning poker solo guarda las etiquetas (`HU-1`… `HU-11`) y los votos, y
-> las capturas de `estimación/` muestran las cartas, no el texto.
->
-> Esto es un hueco de trazabilidad: sin el enunciado y sus criterios de
-> aceptación, la estimación no se puede auditar, QA no tiene contra qué
-> verificar, y dentro de dos semanas nadie va a recordar qué era HU-4.
->
-> **Sugerido:** un archivo `Docs/Historias-de-Usuario.md` con una entrada por
-> historia —enunciado, criterios de aceptación, puntos y módulo que la
-> implementa— y enlazarlo desde aquí. Sara tiene los enunciados en el tablero.
-
-Formato sugerido para cada una:
-
-```markdown
-### HU-3 — <título corto>
-
-**Como** <rol>, **quiero** <acción>, **para** <beneficio>.
-
-**Criterios de aceptación**
-- [ ] ...
-- [ ] ...
-
-**Puntos:** 3 · **Módulo:** Demo/backend/Model/modelo.py · **Estado:** hecho
-```
 
 ## Trazabilidad: de la funcionalidad al código
 
