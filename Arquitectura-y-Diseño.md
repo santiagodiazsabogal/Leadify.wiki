@@ -146,5 +146,6 @@ los de sus vecinas con la penalización de distancia correspondiente.
 
 ---
 
-Las tablas de calibración de cada parámetro están en [[Métricas de Calidad]], y
-cada módulo explica sus decisiones en la cabecera de su propio archivo.
+Cada módulo explica sus decisiones en la cabecera de su propio archivo, y los
+calibradores de `Demo/backend/Model/simulacion/` reproducen las mediciones que
+fijaron cada parámetro.

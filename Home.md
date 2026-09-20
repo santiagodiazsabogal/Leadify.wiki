@@ -17,10 +17,10 @@ Universidad Javeriana.
 | [[Visión General del Proyecto]] | Qué problema resuelve, para quién, y qué entra y qué no en el alcance. |
 | [[Arquitectura y Diseño]] | Cómo está partido el sistema y por qué las decisiones son las que son. |
 | [[Componentes y Tecnologías]] | Qué pieza hace qué, con qué se construyó y dónde vive en el repositorio. |
-| [[DevOps y Automatización]] | Ramas, convenciones de commit, despliegue y qué está automatizado (y qué no). |
+| [[DevOps y Automatización]] | Ramas, despliegue y automatización. *Pendiente de escribir.* |
 | [[Diagramas del Sistema]] | Los seis diagramas: flujo, componentes, datos, recorrido, despliegue y grafos. |
-| [[Gestión de Requerimientos]] | Historias de usuario, estimación en planning poker y trazabilidad a los módulos. |
-| [[Métricas de Calidad]] | Qué se mide, cuánto da hoy y contra qué se compara. |
+| [[Gestión de Requerimientos]] | Historias de usuario y estimación. *Pendiente de escribir.* |
+| [[Métricas de Calidad]] | Qué se mide y cuánto da hoy. *Pendiente de escribir.* |
 | [[Team presentation]] | El equipo y los roles. |
 
 ## Estado actual
@@ -35,7 +35,7 @@ Semana 1 cerrada (dailies del 14 al 18 de septiembre de 2026).
 | **Calificación del lead** | Criterio definido ("listo para asesor" / "en maduración") |
 | **Llamada con Dapta** | Integrada en código; en modo simulado mientras no haya flow real |
 | **Base de datos** | Modelo congelado; los datos del motor son archivos JSON, no un motor SQL |
-| **CI** | Todavía no hay. Ver [[DevOps y Automatización]] |
+| **CI** | Todavía no hay: la verificación se corre a mano |
 
 **Sobre los datos.** No hay leads reales: los 1.000 clientes y las 8.700
 interacciones con las que se entrena el componente colaborativo son sintéticos,
