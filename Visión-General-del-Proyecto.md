@@ -81,10 +81,3 @@ que es cuánto cuesta y en cuánto tiempo se paga.
 
 Perfiles completos en [[Team presentation]].
 
-## De dónde viene el motor
-
-El motor de recomendación es una adaptación de **Machea**, un recomendador de
-vivienda en Bogotá D.C. Eso explica dos cosas que se ven en el repositorio: que
-el catálogo y los grafos estén tan afinados para esta ciudad, y que la guía
-técnica sea tan extensa. Lo que Leadify agrega alrededor es la calificación del
-lead y el cierre con la llamada.
