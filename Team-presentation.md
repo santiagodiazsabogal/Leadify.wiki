@@ -6,7 +6,6 @@ Leadify
 ## Integrantes
 
 ### Juan Diego Ortiz Guerrero
-<img width="200" height="267" alt="Juan Diego" src="![alt](url)" style="display:block" />
 
 **Rol:** DevOps Engineer y Configuration Manager
 **Responsabilidades:** Administración del repositorio, control de ramas y preparación del despliegue y la documentación del sistema
@@ -16,14 +15,12 @@ Soy estudiante de Ingeniería en la Pontificia Universidad Javeriana, apasionado
 ---
 
 ### Carlos Andres Figueroa Vega
-![foto](link-a-la-foto)
 **Rol:** Scrum Master
 **Responsabilidades:** Seguimiento del avance por sprint, gestión de impedimentos y actualización del estado del tablero
 
-I am a Systems Engineering, entrepreneur, and technology and innovation enthusiast. My experience combines software development, artificial intelligence, sales, and marketing, allowing me to approach challenges from both technical and business perspectives. I have led innovation projects and participated in hackathons, turning real-world problems into digital solutions. Currently, I develop products that connect technology, business, and user experience, working with established organizations to create solutions with real-world impact.
+Mi formación es en Ingeniería de Sistemas y me apasionan el emprendimiento, la tecnología y la innovación. Mi experiencia combina el desarrollo de software, la inteligencia artificial, las ventas y el marketing, lo que me permite abordar los retos desde la perspectiva técnica y la de negocio. He liderado proyectos de innovación y participado en hackathons, convirtiendo problemas reales en soluciones digitales. Actualmente desarrollo productos que conectan tecnología, negocio y experiencia de usuario, trabajando con organizaciones establecidas para crear soluciones con impacto real.
 
 ### Santiago Diaz Sabogal
-![foto](link-a-la-foto)
 **Rol:** Quality Assurance Lead
 **Responsabilidades:** Verificación del cumplimiento de los criterios de aceptación y control de calidad funcional de los módulos.
 
@@ -32,7 +29,6 @@ Soy estudiante de Ingeniería de Sistemas en la Pontificia Universidad Javeriana
 ---
 
 ### Sara Cuervo Avendaño
-![foto](link-a-la-foto)
 **Rol:** Product Owner y Sprint Planner
 **Responsabilidades:** Definición de historias de usuario y criterios de aceptación; priorización y distribución del backlog entre iteraciones.
 
